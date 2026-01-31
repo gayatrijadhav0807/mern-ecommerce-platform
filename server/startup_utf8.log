@@ -1,0 +1,80 @@
+﻿node : node:internal/
+modules/cjs/loader:11
+47
+At line:1 char:10
++ node -v; node 
+index.js > 
+startup.log 2>&1; 
+cat startup.log
++          ~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (node:in   
+ ternal/modules/c    
+js/loader:1147:S    
+tring) [], Remot    
+eException
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+  throw err;
+  ^
+
+Error: Cannot find 
+module './middleware/
+errorMiddleware'
+Require stack:
+- 
+C:\project\Ecommerce 
+platform\server\index
+.js
+    at Module._resolv
+eFilename (node:inter
+nal/modules/cjs/loade
+r:1144:15)
+    at Module._load (
+node:internal/modules
+/cjs/loader:985:27)
+    at 
+Module.require (node:
+internal/modules/cjs/
+loader:1235:19)
+    at require (node:
+internal/modules/help
+ers:176:18)
+    at 
+Object.<anonymous> (C
+:\project\Ecommerce p
+latform\server\index.
+js:6:26)
+    at 
+Module._compile (node
+:internal/modules/cjs
+/loader:1376:14)
+    at Module._extens
+ions..js (node:intern
+al/modules/cjs/loader
+:1435:10)
+    at Module.load (n
+ode:internal/modules/
+cjs/loader:1207:32)
+    at Module._load (
+node:internal/modules
+/cjs/loader:1023:12)
+    at Function.execu
+teUserEntryPoint [as 
+runMain] (node:intern
+al/modules/run_main:1
+35:12) {
+  code: 
+'MODULE_NOT_FOUND',
+  requireStack: [ 'C:
+\\project\\Ecommerce 
+platform\\server\\ind
+ex.js' ]
+}
+
+Node.js v20.11.1

@@ -1,0 +1,56 @@
+﻿Starting server...
+Env loaded
+Connecting to DB...
+node : UNCAUGHT EXCEPTION! 
+Shutting down...
+At line:1 char:1
++ node index.js 2>&1 | 
+Out-File output.txt -Encoding 
+utf8
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : 
+    NotSpecified: (UNCAUGHT   
+  EXCEPTION! Shutting down.   
+ ..:String) [], RemoteExce    
+ption
+    + FullyQualifiedErrorId : 
+    NativeCommandError
+ 
+Error: listen EADDRINUSE: 
+address already in use :::5000
+    at 
+Server.setupListenHandle [as 
+_listen2] (node:net:1872:16)
+    at listenInCluster 
+(node:net:1920:12)
+    at Server.listen 
+(node:net:2008:7)
+    at Function.listen 
+(C:\project\Ecommerce platform
+\server\node_modules\express\l
+ib\application.js:635:24)
+    at Object.<anonymous> 
+(C:\project\Ecommerce 
+platform\server\index.js:54:5)
+    at Module._compile (node:i
+nternal/modules/cjs/loader:137
+6:14)
+    at Module._extensions..js 
+(node:internal/modules/cjs/loa
+der:1435:10)
+    at Module.load (node:inter
+nal/modules/cjs/loader:1207:32
+)
+    at Module._load (node:inte
+rnal/modules/cjs/loader:1023:1
+2)
+    at Function.executeUserEnt
+ryPoint [as runMain] (node:int
+ernal/modules/run_main:135:12)
+ {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 5000
+}

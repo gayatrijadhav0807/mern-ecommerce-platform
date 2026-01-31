@@ -1,0 +1,310 @@
+/* High Contrast Colorful Theme */
+:root {
+  --primary-color: #ff3f6c;
+  --secondary-color: #ff9068;
+  --accent-color: #fb8c00;
+  --bg-color: #fff0f5;
+  /* Fallback */
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --text-main: #282c3f;
+  --text-muted: #535766;
+  --border-color: rgba(0, 0, 0, 0.1);
+  --glass-border: 2px solid white;
+  --glass-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+  --myntra-logo: #ff3f6c;
+  --myntra-text: #282c3f;
+  --myntra-nav: #282c3f;
+  --myntra-search: #f5f5f6;
+
+  /* New Gradient Variables */
+  --header-gradient: linear-gradient(90deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+  --hover-pill: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background-color: #f5f5f6;
+  /* Standard Light Grey */
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.2s ease;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Glassmorphism Card Utils - Cleaner & Brighter */
+.glass-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: var(--glass-border);
+  border-radius: 20px;
+  box-shadow: var(--glass-shadow);
+  padding: 2rem;
+}
+
+/* Button Styles */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(255, 63, 108, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 63, 108, 0.4);
+}
+
+.btn-block {
+  display: block;
+  width: 100%;
+}
+
+/* Layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+main {
+  min-height: 80vh;
+}
+
+/* Myntra-Style Header Classes */
+.myntra-header {
+  background: #fff9c4;
+  /* Light Yellow Background */
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  height: 90px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #f0e68c;
+  /* Slightly darker yellow border */
+}
+
+.myntra-logo {
+  font-size: 2.5rem;
+  font-weight: 900;
+  background: linear-gradient(to right, #ff00cc, #333399);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -1px;
+  margin-right: 2rem;
+  text-transform: uppercase;
+  filter: drop-shadow(0 0 5px rgba(255, 0, 204, 0.3));
+}
+
+.myntra-nav-item {
+  color: #333;
+  /* Dark Text */
+  font-weight: 800;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  border-radius: 25px;
+  transition: all 0.3s;
+}
+
+.myntra-nav-item:hover {
+  background: rgba(255, 63, 108, 0.1);
+  color: #ff3f6c;
+  box-shadow: 0 4px 15px rgba(255, 63, 108, 0.2);
+  transform: scale(1.05);
+}
+
+.myntra-search-container {
+  flex: 1;
+  max-width: 500px;
+  margin: 0 2rem;
+  position: relative;
+}
+
+.myntra-search-bar {
+  width: 100%;
+  background: #fff;
+  /* Keep search bar white */
+  border: 1px solid #f0e68c;
+  border-radius: 30px;
+  padding: 12px 10px 12px 50px;
+  color: #333;
+  font-size: 1rem;
+  transition: all 0.3s;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.02);
+}
+
+.myntra-search-bar:focus {
+  border-color: #ff3f6c;
+  box-shadow: 0 0 15px rgba(255, 63, 108, 0.3);
+  outline: none;
+}
+
+.myntra-search-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #555;
+  font-size: 1.2rem;
+}
+
+.myntra-action-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #333;
+  /* Dark Text */
+  font-size: 0.8rem;
+  font-weight: 700;
+  gap: 5px;
+  transition: transform 0.2s, color 0.2s;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.myntra-action-item:hover {
+  background: rgba(255, 63, 108, 0.1);
+  color: #ff3f6c;
+  transform: translateY(-2px);
+}
+
+.myntra-action-icon {
+  font-size: 1.5rem;
+  color: #333;
+  /* Dark Icon */
+  transition: color 0.2s;
+}
+
+.myntra-action-item:hover .myntra-action-icon {
+  color: #ff3f6c;
+}
+
+/* Category Bar Styles - FORCED NEW CLASSES TO BREAK CACHE */
+.category-bar-container-small {
+  background: #fff9c4 !important;
+  /* Light Yellow Background */
+  padding: 8px 0 !important;
+  margin-bottom: 15px !important;
+  overflow-x: auto;
+  white-space: nowrap;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  border-bottom: 1px solid #f0e68c !important;
+  /* Slightly darker yellow border */
+  box-shadow: none !important;
+}
+
+.category-bar-small {
+  display: flex !important;
+  justify-content: center !important;
+  min-width: 100%;
+  gap: 25px !important;
+  padding: 0 15px !important;
+}
+
+.category-item-small {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  color: #333 !important;
+  /* Dark Text */
+  transition: opacity 0.2s !important;
+}
+
+.category-item-small:hover {
+  opacity: 0.8 !important;
+  transform: none !important;
+}
+
+.category-item-small:hover .category-label-small {
+  color: #ff3f6c !important;
+  /* Myntra pink hover */
+}
+
+.category-image-wrapper-small {
+  width: 40px !important;
+  /* Force Very Small */
+  height: 40px !important;
+  margin-bottom: 4px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+.category-image-small {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* Removed inverted filter */
+}
+
+.category-item-small:hover .category-image-wrapper-small {
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.category-label-small {
+  font-size: 11px !important;
+  /* Force Very Small */
+  font-weight: 600 !important;
+  text-align: center !important;
+  color: #282c3f !important;
+  /* Dark Label */
+  text-transform: capitalize !important;
+  letter-spacing: 0px !important;
+}
+
+@media (max-width: 768px) {
+  .category-bar-small {
+    justify-content: flex-start !important;
+    gap: 20px !important;
+  }
+
+  .category-label-small {
+    font-size: 11px !important;
+  }
+
+  .category-image-wrapper-small {
+    width: 40px !important;
+    height: 40px !important;
+  }
+}
